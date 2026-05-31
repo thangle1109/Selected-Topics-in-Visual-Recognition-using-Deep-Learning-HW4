@@ -1,0 +1,20 @@
+# Ignore MacOS system files
+__MACOSX/
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+# Ignore virtual environment directories
+venv/
+env/
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Ignore log files
+*.log
+# Ignore data files
+hw4_realse_dataset/
+# Ignore model files
+checkpoints/
+# Ignore output files
+output/
+results/
+wandb/
